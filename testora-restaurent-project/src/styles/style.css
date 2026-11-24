@@ -1,0 +1,415 @@
+*
+{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+h1{
+    all: unset;
+}
+header
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    background-color: black;
+    flex-wrap: wrap;
+    border-bottom: 1px solid rgb(185, 154, 232);
+}
+.logo
+{
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: gold;
+    margin: 5px;
+}
+.name
+{
+    color: white;
+}
+nav
+{
+    font-size: 15px;
+    color: white;
+    display: flex;
+    gap: 20px;
+}
+.reserve-btn
+{
+    background-color: goldenrod;
+    padding: 15px;
+    font-weight: bold;
+    width: 200px;
+    text-align: center;
+    margin: 10px;
+}
+.welcome-menu
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background-color: rgb(30, 21, 42);
+}
+.welcome{
+    color: goldenrod;
+    font-size: 15px;
+    letter-spacing: 2px;
+    padding: 10px;
+}
+.heading{
+    color: white;
+    font-size: 50px;
+    margin: 10px;
+}
+.heading span
+{
+    color: rgb(185, 154, 232);
+}
+.info
+{
+   color: rgb(207, 188, 236);
+   padding: 20px;
+}
+.text-with-style
+{
+    color: rgb(185, 154, 232);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+.our-story
+{
+    display: grid;
+    grid-template-columns: 6fr 6fr;
+    padding: 80px 120px 80px 120px;
+    background-color: #17121E;
+    align-items: center;
+   gap: 200px;
+}
+.our-p1
+{
+    color: rgb(207, 188, 236);
+    font-size: 15px;
+    padding: 20px 0px 20px 0px;
+}
+.our-head1
+{
+    color: white;
+    font-size: 40px;
+     padding: 20px 0px 20px 0px;
+}
+.our-head1 span{
+    color: rgb(185, 154, 232);
+}
+.our-p2
+{
+     color: rgb(207, 188, 236);
+    font-size: 15px;
+     padding: 20px 0px 20px 0px;
+}
+.our-btn
+{
+    font-weight: bold;
+    color: gold;
+    border: 1px solid gold;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+
+}
+.gold-border-article
+{
+    border: 1px solid gold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 40px;
+    width: 350px;
+    background-color: rgb(33, 23, 46);
+}
+.article-p1
+{
+    color: goldenrod;
+    font-size: 25px;
+    padding: 20px;
+}
+.article-p2
+{
+    color: rgb(207, 188, 236);
+    font-size: 15px;
+    padding: 10px;
+}
+.gold-border-article div
+{
+    border: 1px solid gold;
+    width: 50px;
+    margin: 20px;
+}
+.article-p3
+{
+    color: white;
+    font-size: 25px;
+    margin-top: 10px;
+}
+.menu-main
+{
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    background-color: black;
+    
+}
+.menu-section1
+{
+    text-align: center;
+}
+.gold-para
+{
+    color: goldenrod;
+    letter-spacing: 2px;
+    font-size: 15px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.meanu-heading
+{
+    font-size: 30px;
+    color: white;
+    padding: 10px;
+}
+.meanu-heading .menu-h-col
+{
+    color: rgb(185, 154, 232);
+}
+.meanu-para
+{
+    color: rgb(207, 188, 236);
+    padding: 20px;
+}
+.menu-menu{
+    display: grid;
+    grid-template-columns:4fr 4fr 4fr;
+    gap: 20px;
+    padding: 50px 100px 50px 100px;
+   
+}
+.menu-menu article
+{
+    background-color: rgb(27, 21, 36);
+    text-align: center;
+    border: 1px solid goldenrod;
+    padding: 10px 0px 10px 0px;
+    box-shadow: 0px 0px 10px gold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.menu-gold-num
+{
+    display: block;
+    color: goldenrod;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px;
+}
+.menu-menu-heading
+{
+    color: rgb(185, 154, 232);
+    font-size: 25px;
+    padding: 30px;
+}
+.menu-menu-para
+{
+    color: rgb(207, 188, 236);
+    padding: 30px;
+}
+.div
+{
+    margin: 10px;
+}
+.menu-prize
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px 0px 10px 0px;
+    color: white;
+    border-bottom: 1px solid rgb(87, 87, 87);
+    font-size: 13px;
+}
+.menu-prize-gold
+{
+    color: goldenrod;
+}
+.menu-btn
+{
+    font-weight: bold;
+    color: black;
+    background-color: goldenrod;
+    padding: 20px;
+    width: 160px;
+    text-align: center;
+    margin: 10px;
+}
+.special
+{
+    background-color: #17121E;
+    padding: 50px;
+}
+.special-section1
+{
+    text-align: center;
+}
+.spcial-food
+{
+    display: grid;
+    grid-template-columns: 4fr 4fr 4fr;
+    padding: 50px 100px 50px 100px;
+    gap: 30px;
+    height: 350px;
+}
+.spcial-food article
+{
+    text-align: center;
+    border: 1px solid rebeccapurple;
+    box-shadow: 0px 0px 4px rebeccapurple;
+    background-color: black;
+    padding: 20px;
+}
+.food-name
+{
+    color: rgb(185, 154, 232);
+    font-size: 25px;
+    padding: 10px;
+}
+.food-sepci
+{
+    color: rgb(207, 188, 236);
+    line-height: 30px;
+    padding: 20px;
+}
+.food-prize
+{
+    color: goldenrod;
+    font-weight: bold;
+    font-size: 20px;
+}
+.sugg
+{
+    background-color: black;
+    padding: 50px 100px 50px 100px;
+}
+.our-strong-points
+{
+    display: grid;
+    grid-template-columns: 4fr 4fr 4fr;
+    gap: 30px;
+    padding: 50px 100px 50px 100px;
+}
+.point
+{
+    background-color: rgb(27, 21, 36);
+    text-align: center;
+    border-bottom: 2px solid goldenrod;
+    padding: 20px;
+}
+.point div{
+    color: goldenrod;
+    font-size: 30px;
+    padding: 10px;
+}
+.point h1
+{
+    color: rgb(185, 154, 232);
+    font-size: 25px;
+    padding: 30px;
+}
+.point p
+{
+    color: rgb(207, 188, 236);
+    line-height: 30px;
+    padding: 10px;
+    height: 150px;
+}
+.timing
+{
+    background-color: rgb(36, 26, 50);
+    text-align: center;
+    padding: 50px;
+    border-bottom: 1px solid goldenrod;
+    border-top: 1px solid goldenrod;
+}
+.timing .p{
+    color: rgb(207, 188, 236);
+    padding: 10px;
+    font-size: 15px;
+}
+.timing .time
+{
+    color: goldenrod;
+    font-size: 25px;
+    padding: 10px;
+}
+footer
+{
+     background-color: black;
+}
+.footer-section1
+{
+    text-align: center;
+    padding: 30px;
+}
+.footer-section1 h1
+{
+    font-size: 30px;
+    color: white;
+    letter-spacing: 2px;
+    padding: 10px;
+}
+.footer-section1 span
+{
+    color: goldenrod;
+}
+.footer-section1 p{
+    color: rgb(185, 154, 232);
+    font-size: 12px;
+    letter-spacing: 2px;
+    padding: 10px;
+}
+aside
+{
+    display: grid;
+    gap: 30px;
+    grid-template-columns: 4fr 4fr 4fr;
+}
+aside .one
+{
+    text-align: center;
+    margin-bottom: 30px;
+}
+aside .g-head{
+    color: gold;
+    padding: 10px;
+}
+aside .para
+{
+    color: rgb(207, 188, 236);
+    padding: 10px;
+}
+.foot
+{
+    color: rgb(207, 188, 236);
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    border-top: 1px solid rgb(36, 26, 50);
+}
