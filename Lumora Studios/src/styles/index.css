@@ -1,0 +1,114 @@
+*
+{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+body
+{
+    background-color: rgb(18, 18, 18);
+}
+header
+{
+    background-color: rgb(198, 40, 40);
+    text-align: center;
+    color: white;
+}
+header div
+{
+    padding: 20px;
+}
+header h1{
+    font-size: 30px;
+}
+header p
+{
+    font-size: 15px;
+}
+header nav
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 10px;
+    background-color: rgb(142, 0, 0);
+    font-size: 15px;
+    
+}
+footer
+{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+footer h1{
+    font-size: 30px;
+}
+footer .footp1
+{
+    font-size: 15px;
+}
+footer .footp2
+{
+    font-size: 15px;
+    padding: 10px;
+}
+main
+{
+    display: grid;
+    grid-template-columns: 6fr 6fr;
+    gap: 50px;
+    color: white;
+    padding:100px;
+}
+main section
+{
+    text-align: center;
+    background-color:#242424;
+    padding: 10px;
+    border-radius: 10px;
+    height: 400px;
+}
+main section h1
+{
+    font-size: 25px;
+    padding: 10px;
+}
+main section img{
+    height: 200px;
+    width: 90%;
+    border-radius: 10px;
+}
+main section .main-p1::first-letter
+{
+    color: red;
+    font-size: 30px;
+    font-weight: bold;
+}
+main section .mian-stars::first-letter
+{
+    font-size: 30px;
+}
+aside
+{
+    background-color: #242424;
+    margin: 20px;
+    color: white;
+    padding: 20px;
+}
+aside ul{
+    list-style: none;
+}
+aside li{
+    padding: 5px;
+}
+aside p{
+    background-color: white;
+    padding: 10px;
+    color: black;
+    font-size: 15px;
+}
