@@ -1,0 +1,111 @@
+body
+{
+    background-color: rgb(244, 246, 248);
+    font-family: Arial;
+}
+header
+{
+    background-color: #1E293B;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin: -30px;
+    margin-bottom: 30px;
+}
+header h1{
+   margin-top: 30px;
+}
+nav
+{
+   display: flex;
+   gap: 20px;
+   justify-content: center;
+   padding: 10px;
+
+}
+a
+{
+    all: unset;
+}
+header a:hover
+{
+    color: darkslateblue;
+    cursor:pointer;
+    text-decoration: underline;
+}
+footer
+{
+    background-color: #1E293B;
+    color: white;
+    text-align: center;
+    margin: -30px;
+    padding: 10px;
+    margin-top: 30px;
+}
+footer h1
+{
+    font-size: 25px;
+}
+footer nav{
+    color: cornflowerblue;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+footer a:hover
+{
+    color: white;
+    text-decoration: underline;
+    cursor: pointer;
+}
+aside
+{
+    color: cornflowerblue;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+}
+.mdn
+{
+    border-left: 1px solid white;
+    border-right: 1px solid white;
+    padding: 0px 5px 0px 5px;
+}
+section
+{
+    background-color: white;
+    border: 1px solid rgb(201, 201, 201);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 40px 20px 40px;
+}
+section a
+{
+    color: rgb(42, 42, 201);
+    font-weight: bold;
+}
+section a:hover
+{
+    text-decoration: underline;
+    cursor: pointer;
+}
+section h1{
+    all: unset;
+    font-size: 25px;
+    font-weight: bold;
+}
+section h2{
+    all: unset;
+    font-size: 20px;
+    font-weight: bold;
+}
+article
+{
+    border: 1px solid rgb(201, 201, 201);
+    border-radius: 10px;
+    padding: 20px;
+    margin-left: 5px;
+    margin-bottom: 15px;
+    background-color: #F8FAFC;
+}
