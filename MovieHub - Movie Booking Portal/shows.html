@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <title>MovieHub - Shows</title>
+</head>
+<body>
+    <header align="center">
+        <h1><span class="bi bi-clock">Show Schedule</span></h1>
+        <nav>
+            <a href="./index.html"> Home </a>|
+            <a href="./movies.html"> Movies </a>|
+            <a href="./shows.html"> Shows </a>|
+            <a href="./offers.html"> Offers </a>|
+            <a href="./booking.html"> Book Ticket </a>
+        </nav>
+    </header>
+    <hr>
+    <section>
+        <h2>Today's Shows</h2>
+        <table border="2" cellpadding="10">
+            <tr>
+                <th>Time</th>
+                <th>Movie</th>
+                <th>Screen</th>
+                <th>Seat Type</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td rowspan="2">10:00 AM</td>
+                <td>Pushpa 2</td>
+                <td>Screen 1</td>
+                <td>Regular</td>
+                <td>&#8377;180</td>
+            </tr>
+            <tr>
+                <td>Pushpa 2</td>
+                <td>Screen 1</td>
+                <td>Premium</td>
+                <td>&#8377;250</td>
+            </tr>
+            <tr>
+                <td rowspan="2">01:30 PM</td>
+                <td>Devara</td>
+                <td>Screen 2</td>
+                <td>Regular</td>
+                <td>&#8377;200</td>
+            </tr>
+            <tr>
+                <td>Pushpa 2</td>
+                <td>Screen 2</td>
+                <td>Premium</td>
+                <td>&#8377;280</td>
+            </tr>
+            <tr>
+                <td rowspan="2">06:30 PM</td>
+                <td>Kalki 2898 AD</td>
+                <td>Screen 3</td>
+                <td>Regular</td>
+                <td>&#8377;220</td>
+            </tr>
+            <tr>
+                <td>Kalki 2898 AD</td>
+                <td>Screen 3</td>
+                <td>Premium</td>
+                <td>&#8377;300</td>
+            </tr>
+            <tr>
+                <th colspan="4">Starting Ticket Price</th>
+                <th>&#8377;180</th>
+            </tr>
+        </table>
+    </section>
+    <hr>
+    <section>
+        <h2>Seat Categories</h2>
+        <ul>
+            <li>Regular - &#8377;180 onwards</li>
+            <li>Premium - &#8377;250 onwards</li>
+            <li>VIP - &#8377;350 onwards</li>
+        </ul>
+    </section>
+    <div>
+        <a href="./booking.html">Book Ticket</a>
+        <br>
+        <br>
+        <a href="./index.html">Back to Home</a>
+    </div>
+</body>
+</html>
