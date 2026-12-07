@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VendorMart - Vendor Registration Portal</title>
+</head>
+<body>
+    <header align="center">
+        <h1>VendorMart</h1>
+        <p>Online Vendor Registration Portal</p>
+        <nav>
+            <a href="#registration">Register</a> |
+            <a href="#products">Products</a> |
+            <a href="#help">Help</a>
+        </nav>
+    </header>
+    <hr>
+    <section align="center">
+        <h2>Become a Vendor</h2>
+        <p>Join VendorMart and start selling your products online. Complete the registration form below.</p>
+        <img src="./public/images/vendormart.jpg" alt="your Browser is Unable to load" style="width: 100%; height: 300px;">
+    </section>
+    <hr>
+    <section id="products">
+        <h2>Popular Product Categories</h2>
+        <img src="./public/images/Mobiles & Accessories.jpg" alt="your Browser is Unable to load" style="width: 300px; height: 300px;">
+        <p>Mobiles & Accessories</p>
+        <br>
+        <img src="./public/images/laptop.jpg" alt="your Browser is Unable to load" style="width: 300px; height: 300px;">
+        <p>Laptops</p>
+        <br>
+        <img src="./public/images/headphones.jpg" alt="your Browser is Unable to load" style="width: 300px; height: 300px;">
+        <p>Headphones</p>
+    </section>
+    <hr>
+    <form>
+         <main>
+        <h2 id="registration">Vendor Registration</h2>
+        <fieldset>
+            <legend>Account Details</legend>
+            <br>
+            <label for="vname">Vendor Name</label>
+            <br>
+            <br>
+            <input type="text" placeholder="Enter Vendor Name" name="name" id="vname">
+            <br>
+            <br>
+            <label for="password">Password</label>
+            <br>
+            <br>
+            <input type="password" placeholder="Enter password" name="password" id="password">
+            <br>
+            <br>
+            <label for="email">Business Email</label>
+            <br>
+            <br>
+            <input type="email" placeholder="Enter Business Emaile" name="email" id="email">
+        </fieldset>
+         <fieldset>
+            <legend>Business Details</legend>
+            <br>
+            <label for="url">Company Website</label>
+            <br>
+            <br>
+            <input type="text" placeholder="https://example.com" name="companyurl" id="url">
+            <br>
+            <br>
+            <label for="products">Search Products</label>
+            <br>
+            <br>
+            <input type="text" placeholder="Search Products" name="products" id="products">
+            <br>
+            <br>
+            <label for="number">Quantity</label>
+            <br>
+            <br>
+            <input type="number" value="1" name="number" id="number" min="1">
+        </fieldset>
+        <fieldset>
+            <legend>Vendor Verification</legend>
+            <br>
+            <label for="vid">Vendor ID</label>
+            <br>
+            <br>
+            <input type="text" readonly value="VM1024" name="vid" id="vid">
+            <br>
+            <br>s
+            <label for="gst">GST Number</label>
+            <br>
+            <br>
+            <input type="text"  value="29ABCDE1234F1Z5" disabled name="gst" id="gst">
+        </fieldset>
+        <fieldset>
+            <legend>Additional Information</legend>
+            <label for="text-area">Business Address</label>
+            <br>
+            <br>
+            <textarea name="Business-address" id="text-area" cols="40" rows="5"></textarea>
+            <br><br>
+            <label for="">Vendor type</label>
+            <input type="radio" name="v-type" id="v-type" value="Manufacturer"> Manufacturer
+            <input type="radio" name="v-type" id="v-type" value="Supplier"> Supplier 
+            <input type="radio" name="v-type" id="v-type" value="Retailer"> Retailer
+        </fieldset>
+        <br>
+        <input type="checkbox" value=" I agree to the VendorMart terms and conditions." id="terms" name="terms">I agree to the VendorMart terms and conditions.
+        <br>
+        <br>
+        <button>Register Vendor</button>
+        <button>Clear Form</button>
+    </main>
+    <hr>
+
+    </form>
+       <section id="help">
+        <h2>Need Help</h2>
+        <p>New vendors can check our registration guidelines.</p>
+        <a href="https://www.google.com">Vendor Registration Guide (Google)</a>
+        <br>
+        <br>
+        <a href="mailto:ay934353@gmail.com">Contact Support</a>
+    </section>
+    <hr>
+    <footer align="center">
+        <p>© 2026 VendorMart. All Rights Reserved.</p>
+        <br>
+        <a href="#registration">Back to Registration</a>
+    </footer>
+</body>
+</html>
