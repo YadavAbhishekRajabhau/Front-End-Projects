@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/styles/index.css">
+    <title>SPACE CAMP REGISTRATION</title>
+</head>
+
+<body>
+    <div class="form">
+        <header>
+            <h1>SPACE CAMP</h1>
+            <p>Reach Beyond the Stars • Train Like an Astronaut</p>
+        </header>
+        <section class="hero-section">
+            <img src="./public/images/astronaut.jpg" alt="your browser is unable to load">
+        </section>
+        <main>
+            <div class="heading">
+                <h2>Explorer Registration Form</h2>
+            </div>
+            <form action="">
+                <div class="element">
+                    <div>
+                        <label for="name">Explorer Name</label>
+                        <div>
+                            <input type="text" placeholder="Enter Explorer Name" name="name" id="name" pattern="^[A-Z][a-z]{3,14}$">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="password">Password</label>
+                        <div>
+                            <input type="password" placeholder="Create Password" id="password" name="password" pattern="^(?=.*[A-Z])(?=.*[0-9])(?=.*[\W])[\w\W]{8,15}$">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="element">
+                    <div>
+                        <label for="age">Age</label>
+                        <div>
+                            <input type="number" min="0" max="150" name="age" id="age">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="fit-score">Fitness Score</label>
+                        <div>
+                            <input type="range" min="0" max="10" name="fit-score" id="fit_score">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="element">
+                    <div>
+                        <label for="date">Camp Date</label>
+                        <div>
+                            <input type="date" name="date" id="date">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="time">Reporting Time</label>
+                        <div>
+                            <input type="time" name="time" id="time">
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="briefing">Mission Briefing</label>
+                    <div>
+                        <input type="datetime-local" name="briefing" id="briefing">
+                    </div>
+                </div>
+
+                <div class="element">
+                    <div>
+                        <label for="color">Preferred Suit Color</label>
+                        <div>
+                            <input type="color" name="suitcolor" id="color">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="id">Upload ID Card</label>
+                        <div>
+                            <input type="file" name="id" id="id" accept=".jpg,.png">
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="why-astronaut">Why do you want to become an Astronaut?</label>
+                    <div>
+                        <textarea name="why-astronaut" id="why-astronaut" cols="40" rows="5"></textarea>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="fitness">Medical Fitness</label>
+                    <div>
+                        <meter class="fitness" name="fitness" id="fitness" value="4" min="0" max="5"></meter>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="Progress">Registration Progress</label>
+                    <div>
+                        <progress class="Progress" value="6" min="0" max="10" id="Progress" name="Progress"></progress>
+                    </div>
+                </div>
+
+                <div>
+                    <button type="submit" class="btn-submit">Submit</button>
+                </div>
+            </form>
+        </main>
+    </div>
+</body>
+
+</html>
