@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <title>Multimedia</title>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            font-family: Arial;
+        }
+        body
+        {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-top: 20px;
+            padding-bottom: 20px;
+
+        }
+        .main
+        {
+            width: 70%;
+            height: 80%;
+            background-color: lightpink;
+            border-radius: 10px;
+            box-shadow: 1px 1px 10px darkorchid;
+        }
+        header {
+            background-color: blueviolet;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+
+        .logo {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .bi-music-player-fill {
+            color: purple;
+            font-size: 20px;
+            padding: 5px;
+        }
+
+        header p {
+            padding: 10px;
+            font-size: 20px;
+        }
+
+        marquee {
+            color: white;
+            background-color: rgb(215, 154, 240);
+            padding: 10px;
+        }
+
+        .image {
+            padding: 10px;
+            height: 400px;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            border-radius: 10px;
+        }
+        .mid
+        {
+            padding: 20px;
+        }
+        .vid-text {
+            text-align: center;
+            padding: 20px;
+        }
+        .vid-text h2
+        {
+            color: blueviolet;
+            font-size: 25px;
+        }
+        .vid-text p 
+        {
+            color: white;
+            font-size: 20px;
+        }
+
+        .video {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 400px;
+            padding: 20px;
+            background-color: black;
+            border-radius: 10px;
+        }
+
+        video {
+            height: 100%;
+            width: 100%;
+            border-radius: 10px;
+        }
+        footer
+        {
+            text-align: center;
+            background-color: blueviolet;
+            font-weight: bold;
+            padding: 20px;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+
+        }
+        .audio
+        {
+            text-align: center;
+        }
+        .audio-text
+        {
+            display: flex;
+            color: blueviolet;
+            font-size: 20px;
+            justify-content: center;
+            align-items: center;
+        }
+        .audio p{
+            color: white;
+            font-size: 15px;
+        }
+        audio
+        {
+            width: 90%;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        .you-tube-vid
+        {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+            background-color: black;
+            margin-left: 20px;
+            margin-right: 20px;
+            border-radius: 10px;
+            height: 600px;
+        }
+        iframe
+        {
+            height: 90%;
+            width: 95%;
+        }
+        .section
+        {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+            padding-left: 25px;
+            padding-right: 25px;
+            margin-bottom: 20px;
+        }
+        article
+        {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background-color: lightcoral;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        article h2
+        {
+            color: blueviolet;
+        }
+        ul{
+            list-style: none;
+        }
+        li
+        {
+            padding: 5px;
+            border-bottom: 1px solid gray;
+        }
+        .info
+        {
+            text-align: center;
+            padding: 20px;
+        }
+       .info h2{
+        color: blueviolet;
+        padding: 10px;
+       }
+       .info p
+       {
+        font-size: 18px;
+       }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <header>
+            <div class="logo">
+                <span class="bi bi-music-player-fill"></span>
+                <h1>Multimedia</h1>
+            </div>
+            <div>
+                <span>Learn • Watch • Listen • Explore</span>
+            </div>
+        </header>
+        <div>
+            <marquee>Welcome To Our Multimedia Website</marquee>
+        </div>
+        <section class="mid">
+            <article class="image">
+                <img src="./public/images/tecnology.webp" alt="error..">
+            </article>
+            <div class="vid-text">
+                <h2><span class="bi bi-camera-video-fill"></span> Featured Video</h1>
+                <p>Watch the featured multimedia video below.</p>
+            </div>
+            <div class="video">
+                <video src="./public/videos/mixkit-waterfall-in-forest-2213-hd-ready.mp4" controls></video>
+            </div>
+        </section>
+        <section class="audio">
+            <div>
+                <div class="audio-text">
+                    <span class="bi bi-music-note"></span>
+                    <h2>Featured Audio</h2>
+                </div>
+                <p>Listen to our multimedia audio demonstration.</p>
+            </div>
+            <div class="audio-audio">
+                <audio src="./public/audios/Tujhe Kitna Chahein Aur (Film Version) - NaaSongs.mp3" controls></audio>
+            </div>
+        </section>
+        <section class="you-tube-vid">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/aM7ZcE-Q1o4?si=GO2IJvWiyi2j8Psk"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+        <section class="section">
+            <article>
+                <h2> <span class="bi bi-link"></span>Supported Video Formats</h2>
+                <ul>
+                    <li>.mp4</li>
+                    <li>.avi</li>
+                    <li>.ogg</li>
+                    <li>.webm</li>
+                </ul>
+            </article>
+            <article>
+                <h2> <span class="bi bi-music-note"></span>Supported Audio Formats</h2>
+                <ul>
+                    <li>.mp4</li>
+                    <li>.avi</li>
+                    <li>.ogg</li>
+                    <li>.webm</li>
+                </ul>
+            </article>
+        </section>
+        <section class="info">
+            <h2><span class="bi bi-book-fill"></span> About Multimedia</h2>
+            <p>HTML Multimedia allows us to display videos, play audio files, embed YouTube videos, and create
+                interactive
+                multimedia webpages. Modern HTML mainly uses the<b> video, audio,</b> and <b>iframe </b> elements for
+                multimedia content.</p>
+        </section>
+        <footer>
+            <p>© 2026 Multimedia Showcase Website</p>
+        </footer>
+    </div>
+</body>
+
+</html>
