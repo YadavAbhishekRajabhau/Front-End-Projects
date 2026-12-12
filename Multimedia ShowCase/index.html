@@ -13,8 +13,8 @@
             box-sizing: border-box;
             font-family: Arial;
         }
-        body
-        {
+
+        body {
             display: flex;
             justify-content: center;
             align-items: center;
@@ -22,16 +22,17 @@
             padding-bottom: 20px;
 
         }
-        .main
-        {
+
+        .main {
             width: 70%;
             height: 80%;
-            background-color: lightpink;
+            background-color: #a2d2ff;
             border-radius: 10px;
             box-shadow: 1px 1px 10px darkorchid;
         }
+
         header {
-            background-color: blueviolet;
+            background-color: #cdb4db;
             padding: 20px;
             text-align: center;
             color: white;
@@ -59,7 +60,7 @@
 
         marquee {
             color: white;
-            background-color: rgb(215, 154, 240);
+            background-color: gray;
             padding: 10px;
         }
 
@@ -73,21 +74,22 @@
             height: 100%;
             border-radius: 10px;
         }
-        .mid
-        {
+
+        .mid {
             padding: 20px;
         }
+
         .vid-text {
             text-align: center;
             padding: 20px;
         }
-        .vid-text h2
-        {
+
+        .vid-text h2 {
             color: blueviolet;
             font-size: 25px;
         }
-        .vid-text p 
-        {
+
+        .vid-text p {
             color: white;
             font-size: 20px;
         }
@@ -107,8 +109,8 @@
             width: 100%;
             border-radius: 10px;
         }
-        footer
-        {
+
+        footer {
             text-align: center;
             background-color: blueviolet;
             font-weight: bold;
@@ -117,30 +119,31 @@
             border-bottom-right-radius: 10px;
 
         }
-        .audio
-        {
+
+        .audio {
             text-align: center;
         }
-        .audio-text
-        {
+
+        .audio-text {
             display: flex;
             color: blueviolet;
             font-size: 20px;
             justify-content: center;
             align-items: center;
         }
-        .audio p{
+
+        .audio p {
             color: white;
             font-size: 15px;
         }
-        audio
-        {
+
+        audio {
             width: 90%;
             margin-top: 20px;
             margin-bottom: 20px;
         }
-        .you-tube-vid
-        {
+
+        .you-tube-vid {
             display: flex;
             justify-content: center;
             align-items: center;
@@ -151,13 +154,13 @@
             border-radius: 10px;
             height: 600px;
         }
-        iframe
-        {
+
+        iframe {
             height: 90%;
             width: 95%;
         }
-        .section
-        {
+
+        .section {
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -166,40 +169,43 @@
             padding-right: 25px;
             margin-bottom: 20px;
         }
-        article
-        {
+
+        article {
             display: flex;
             flex-direction: column;
             justify-content: center;
-            background-color: lightcoral;
+            background-color: black;
             padding: 10px;
             border-radius: 10px;
+            color: white;
         }
-        article h2
-        {
+
+        article h2 {
             color: blueviolet;
         }
-        ul{
+
+        ul {
             list-style: none;
         }
-        li
-        {
+
+        li {
             padding: 5px;
             border-bottom: 1px solid gray;
         }
-        .info
-        {
+
+        .info {
             text-align: center;
             padding: 20px;
         }
-       .info h2{
-        color: blueviolet;
-        padding: 10px;
-       }
-       .info p
-       {
-        font-size: 18px;
-       }
+
+        .info h2 {
+            color: blueviolet;
+            padding: 10px;
+        }
+
+        .info p {
+            font-size: 18px;
+        }
     </style>
 </head>
 
@@ -223,7 +229,7 @@
             </article>
             <div class="vid-text">
                 <h2><span class="bi bi-camera-video-fill"></span> Featured Video</h1>
-                <p>Watch the featured multimedia video below.</p>
+                    <p>Watch the featured multimedia video below.</p>
             </div>
             <div class="video">
                 <video src="./public/videos/mixkit-waterfall-in-forest-2213-hd-ready.mp4" controls></video>
@@ -242,10 +248,7 @@
             </div>
         </section>
         <section class="you-tube-vid">
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/aM7ZcE-Q1o4?si=GO2IJvWiyi2j8Psk"
-                title="YouTube video player" frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/mfmbJETEDMA?si=_f92Eg3XWMpJHjnF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </section>
         <section class="section">
             <article>
