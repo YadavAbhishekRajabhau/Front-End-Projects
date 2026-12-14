@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body
+        {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: aquamarine;
+            font-family: Arial;
+        }
+        .container
+        {
+            width: 400px;
+            background-color: white;
+            border-radius: 10px;
+        }
+        .form-title
+        {
+            text-align: center;
+            color: darkblue;
+        }
+        form
+        {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: left;
+            width: 90%;
+            padding: 20px;
+            margin: 20px;
+        }
+        label
+        {
+            font-weight: bold;
+            font-size: 20px;
+        }
+        .element input
+        {
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            width: 80%;
+            margin-top: 5px;
+            font-size: 15px;
+            outline: none;
+        }
+        .check
+        {
+            font-size: 15px;
+            font-weight: bold;
+            padding: 20px 0px 20px 0px;
+        }
+        button
+        {
+            padding: 15px;
+            width: 90%;
+            color: white;
+            background-color: blue;
+            border-radius: 5px;
+            border: none;
+        }
+        button:hover
+        {
+            cursor: pointer;
+            background-color: rgb(53, 151, 53);
+        }
+        input:required
+        {
+            border: 2px solid red;
+        }
+        input:focus
+        {
+            border: 3px solid red;
+        }
+        input[type="text"]:read-only{
+         background-color: rgb(231, 230, 230);   
+        }
+        input[type="number"]
+        {
+            background-color: rgb(199, 236, 199);
+        }
+        input:hover:read-only
+        {
+            cursor: not-allowed;
+
+        }
+        input:read-only:focus
+        {
+            border-color: blue;
+        }
+        input[type="checkbox"]:checked+span
+        {
+            color: green;
+        }
+        input:valid
+        {
+            border-color: green;
+        }
+      
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="form-title">
+            <h1>Student Registration Form</h1>
+        </div>
+        <div>
+            <form>
+                <div class="element">
+                    <label for="sid">Student Id</label>
+                    <div>
+                        <input type="text" name="sid" value="STD2026001" readonly>
+                    </div>
+                </div>
+                <div class="element">
+                    <label for="sid">Full Name</label>
+                    <div>
+                        <input type="text" name="sid" placeholder="Enter Full Name" required>
+                    </div>
+                </div>
+                <div class="element">
+                    <label for="sid">Email</label>
+                    <div>
+                        <input type="email" name="sid" placeholder="Enter Email" required>
+                    </div>
+                </div>
+                <div class="element">
+                    <label for="sid">Age</label>
+                    <div>
+                        <input type="number" name="age" min="18" max="30" placeholder="Enter Age" required>
+                    </div>
+                </div>
+                <div class="check">
+                    <input type="checkbox"> <span>I Accept Terms & Conditions</span>
+                </div>
+                <div>
+                    <button>Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
