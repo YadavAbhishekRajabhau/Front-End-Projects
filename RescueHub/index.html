@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RescueHub | Emergency Assistance at Your Fingertips</title>
+    <style>
+        *
+        {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+            font-family: Arial;
+        }
+        header
+        {
+            background-color: rgb(160, 11, 11);
+            text-align: center;
+            color: beige;
+            padding: 30px;
+        }
+        header h1{
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+        nav
+        {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5%;
+            background-color: black;
+            color: beige;
+            font-weight: bold;
+            padding: 20px;
+            position: sticky;
+            top: 0px;
+        }
+        nav a
+        {
+            color: unset;
+            text-decoration: none;
+        }
+        a:hover
+        {
+            color: rgb(160, 11, 11);
+        }
+        footer
+        {
+            background-color: black;
+            color: white;
+            font-size: 15px;
+            text-align: center;
+            padding: 15px;
+        }
+       .emg-assist
+       {
+        background-color: #FFE5E5;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px;
+       }
+       .emg-assist h2{
+        font-size: 40px;
+        font-weight: bold;
+        margin-top: 10px;
+        margin-bottom: 10px;
+       }
+       .emg-assist p{
+        margin-bottom: 10px;
+        font-size: 18px;
+       }
+       button
+       {
+        border: unset;
+        background-color: rgb(187, 40, 40);
+        padding: 10px;
+        border-radius: 5px;
+        color: white;
+       }
+       button:hover
+       {
+        cursor: pointer;
+        background-color: rgb(160, 11, 11);
+       }
+       .services{
+        text-align: center;
+         background-color: #F4F6F8;
+         padding: 20px;
+       }
+       .container
+       {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 30px;
+        padding: 30px;
+        position: sticky;
+       }
+       .card
+       {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0px 0px 5px black;
+            padding: 30px;
+            height: 300px;
+            width: 300px;
+       }
+        .card-header
+       {
+        padding: 10px;
+        font-size: 50px;
+       }
+       .card-body
+       {
+        padding: 10px;
+       }
+       .card-footer
+       {
+        padding: 10px;
+       }
+       .contact
+       {
+        background-color: #FFF3E0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 40px;
+       }
+       .contact h2{
+        padding: 10px;
+        margin-bottom: 30px;
+        font-size: 30px;
+       }
+       .contact ul{
+        list-style: none;
+        background-color: white;
+        width: 300px;
+        padding: 20px;
+        border-radius: 10px;
+
+       }
+       .contact li
+       {
+        padding: 10px;
+        border-bottom: 1px solid lightgray;
+       }
+       .sos
+       {
+        position: fixed;
+        bottom: 100px;
+        right: 10px;
+       }
+       .sos span
+       {
+        background-color: rgb(187, 40, 40);
+        color: white;
+        text-align: center;
+        padding: 30px 20px 30px 20px;
+        border-radius: 50%;
+       }
+       .sos span:hover
+       {
+        cursor: pointer;
+       }
+       .notification
+       {
+        font-size: 12px;
+        padding: 5px;
+        border-radius: 10px;
+        font-weight: bold;
+        position: absolute;
+        top: 50px;
+        color: #F4F6F8;
+        background-color: rgb(160, 11, 11);
+       }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>RescueHub</h1>
+        <p>Emergency Assistance at Your Fingertips</p>
+    </header>
+    <nav>
+        <span><a href="">Home</a></span>
+        <span><a href="">Emergency</a></span>
+        <span><a href="">Hospitals</a></span>
+        <span><a href="">Contacts</a></span>
+    </nav>
+    <section class="emg-assist">
+        <h2>Emergency Assistance</h2>
+        <p>Stay calm. Get the right help at the right time.</p>
+        <button>Get Emergency Help</button>
+    </section>
+    <section class="services">
+        <div>
+            <h2>Emergency Services</h2>
+        </div>
+        <div class="container">
+            <div class="card">
+                <div class="card-header">
+                    <span>🚑</span>
+                    <span class="notification">24/7</span>
+                </div>
+                <div class="card-body">
+                    <h2>Ambulance</h2>
+                    <p>Get immediate medical transportation.</p>
+                </div>
+                <div class="card-footer">
+                    <button>Call Ambulance</button>
+                </div> 
+            </div>
+             <div class="card">
+                <div class="card-header">
+                    <span>🚑</span>
+                    <span class="notification">URGENT</span>
+                </div>
+                <div class="card-body">
+                    <h2>Ambulance</h2>
+                    <p>Get immediate medical transportation.</p>
+                </div>
+                <div class="card-footer">
+                    <button>Call Ambulance</button>
+                </div> 
+            </div>
+             <div class="card">
+                <div class="card-header">
+                    <span>🚑</span>
+                    <span class="notification">AVAILABLE</span>
+                </div>
+                <div class="card-body">
+                    <h2>Ambulance</h2>
+                    <p>Get immediate medical transportation.</p>
+                </div>
+                <div class="card-footer">
+                    <button>Call Ambulance</button>
+                </div> 
+            </div>
+        </div>
+    </section>
+    <section class="contact">
+        <h2>📞 Emergency Contacts</h2>
+        <ul>
+            <li>🚓 Police: 100</li>
+            <li>🚑 Ambulance: 108</li>
+            <li>🚒 Fire Service: 101</li>
+            <li>🆘 Emergency: 112</li>
+        </ul>
+
+    </section>
+    <footer>
+        <p>© 2026 RescueHub | Emergency Assistance</p>
+    </footer>
+    <div class="sos">
+        <span>🚨sos</span>
+    </div>
+</body>
+</html>
