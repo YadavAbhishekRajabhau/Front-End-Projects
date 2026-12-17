@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Subscription Plans</title>
+    <style>
+        body
+        {
+            background-color: black;
+            font-family: Arial;
+             display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            padding: 20px;
+            flex-wrap: wrap;
+        }
+        .card
+        {
+            width: 300px;
+            height: 450px;
+            border: 1px solid red;
+            border-radius: 10px;
+            background-color: #222831;
+            color: white;
+            padding: 20px;
+            transition: 0.5s;
+            margin-top: 20px;
+            box-shadow: 5px 5px 10px red;
+        }
+        .card .head{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .card .head .logo
+        {
+            font-size: 35px;
+            color: red;
+        }
+        .card .text
+        {
+            font-size: 20px;
+            font-weight:bold;
+        }
+        .card .head .plan
+        {
+            font-size: 35px;
+            color: rgb(255, 79, 79);
+            padding: 10px;
+            font-weight:bold;
+        }
+        .card ul{
+            list-style: none;
+            list-style-type:"\2714";
+        }
+        .card ul li{
+            padding: 10px;
+            font-size: 15px;
+            border-bottom: 1px solid whitesmoke;
+        }
+        .card .footer
+        {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .card button{
+            border: none;
+            background-color: green;
+            width: 90%;
+            padding: 15px;
+            font-size: 15px;
+            font-weight: bold;
+            color: white;
+            border-radius: 10px;
+        }
+        .card button:hover
+        {
+            background-color: rgb(2, 80, 2);
+            cursor: pointer;
+        }
+        .card:hover
+        {
+            transform: translateY(-10px);
+            transition: 1s;
+            box-shadow: none;
+        }
+       
+        @media (max-width: 800px)
+        {
+           body
+           {
+             background-color: black;
+            font-family: Arial;
+             display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            padding: 20px;
+           }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="head">
+            <h1 class="logo">NETFLIX</h1>
+            <span class="text">Basic Plan</span>
+            <span class="plan">₹199 / Month</span>
+        </div>
+        <div class="body">
+             <ul>
+                <li>HD Quality</li>
+                <li>Watch on 1 Device</li>
+                <li>Unlimited Movies</li>
+                <li>Download Offline</li>
+                <li>No Cancellation Charges</li>
+            </ul>
+        </div>
+        <div class="footer">
+           <button>Subscribe Now</button>
+        </div>
+    </div>
+      <div class="card" style="width: 300px; height: 500px;">
+        <div class="head">
+            <h1 class="logo">NETFLIX</h1>
+            <span class="text">Standard Plan</span>
+            <span class="plan">₹499 / Month</span>
+        </div>
+        <div class="body">
+             <ul>
+                <li>Full HD Quality</li>
+                <li>Watch on 2 Device</li>
+                <li>Unlimited Movies & Shows</li>
+                <li>Download Offline</li>
+                <li>No Cancellation Charges</li>
+            </ul>
+        </div>
+        <div class="footer">
+           <button>Subscribe Now</button>
+        </div>
+    </div>
+      <div class="card" style=" width: 300px; height: 550px; border: 1px solid gold; box-shadow: 3px 3px 10px goldenrod;">
+        <div class="head">
+            <span style="background-color: gold; border-radius: 50px; padding: 10px; color: black;">⭐ Most Popular</span>
+            <h1 class="logo">NETFLIX</h1>
+            <span class="text">Premium Plan</span>
+            <span class="plan">₹649 / Month</span>
+        </div>
+        <div class="body">
+             <ul>
+                <li>Ultra HD (4K)</li>
+                <li>Watch on 4 Device</li>
+                <li>Unlimited Movies & TV Shows</li>
+                <li>Download Offline</li>
+                <li>Ad-Free Experience</li>
+                <li>No Cancellation Charges</li>
+            </ul>
+        </div>
+        <div class="footer">
+           <button>Subscribe Now</button>
+        </div>
+    </div>
+</body>
+</html>
