@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: url(./public/images/banner.png);
+            background-size: cover;
+            font-family: Arial;
+            background-attachment: fixed;
+        }
+
+        article {
+            background-image: url(./public/images/banner.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            width: 100%;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .text {
+            background-color: aliceblue;
+            text-align: justify;
+            font-size: 20px;
+            padding: 30px;
+        }
+
+        .blank {
+            width: 100%;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            color: antiquewhite;
+        }
+        section
+        {
+            background-color: aliceblue;
+            font-size: 20px;
+            text-align: justify;
+            padding: 30px;
+            line-height: 40px;
+        }
+        section .upper
+        {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        section .text1
+        {
+            margin-bottom: 20px;
+
+        }
+        section .scroll
+        {
+            background-image: url(./public/images/banner.png);
+            width: 800px;
+            height: 400px;
+            padding: 20px;
+            background-size: cover;
+            background-attachment: scroll;
+            overflow:scroll;
+        }
+       
+    </style>
+</head>
+
+<body>
+    <header style="text-align: center; background-color: aliceblue; padding: 20px;">
+        <h1>CSS Background</h1>
+    </header>
+    <article>
+        <h1 style="color: aliceblue;">Background Attachmnet</h1>
+    </article>
+    <div class="text">
+        <p>The default value of background-attachment is scroll. The background image moves together with the page
+            whenever the user scrolls.
+
+            Both the text and the background image scroll at the same speed. The image always stays attached to the
+            element itself.
+
+            This behaviour is commonly used for normal website sections where no special scrolling effect is required.
+
+            Since this is the default behaviour, you usually don't need to write background-attachment: scroll; unless
+            you want to make it explicit.</p>
+    </div>
+    <div class="blank">
+        <h1>background-attachment: fixed</h1>
+    </div>
+    <section>
+        <div class="text1">
+            <p>The background-attachment: fixed property keeps the background image fixed relative to the browser
+                window.
+
+                When the user scrolls the page, the content moves, but the background image remains in the same
+                position, creating a parallax-like scrolling effect.
+
+                This effect is commonly used in landing pages, travel websites, portfolios, and modern UI designs to
+                make sections more attractive.
+
+                Be careful while using fixed backgrounds because some mobile browsers may not fully support this
+                behaviour.</p>
+        </div>
+        <div class="upper">
+            <h2>background-attachment: local</h2>
+            <div class="scroll">
+                <p>The background-attachment: local property makes the background image scroll together with the content
+                    inside this container.
+
+                    This property works only when the element has its own scrolling area using overflow: auto or
+                    overflow: scroll.
+
+                    As you scroll inside this box, both the text and the background image move together.
+
+                    Unlike fixed, the image is not attached to the browser window. Unlike scroll, it responds only to
+                    the scrolling inside this container.
+
+                    Local backgrounds are useful for scrollable cards, chat windows, documentation panels, and other
+                    containers with internal scrolling.
+
+                    Keep scrolling inside this box to clearly observe how the background moves along with the content.
+
+                    This behaviour provides a better user experience when a section contains a large amount of content
+                    inside a fixed-height container.
+
+                    Try comparing all three values — scroll, fixed, and local — to understand the difference in
+                    background movement.</p>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
