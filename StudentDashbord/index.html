@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.css">
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+    <title>Document</title>
+    <style>
+        #top,#bottom
+        {
+            gap: 5px;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+        #top div,#bottom div
+        {
+            width: 33%;
+            border-radius: 10px;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+       
+    </style>
+</head>
+
+<body style="background-color: lightgray;" class="w-100">
+    <header class=" d-flex justify-content-between bg-black text-white align-items-center p-2 w-100">
+        <div>
+            <h1>LearningHub</h1>
+        </div>
+        <nav class="d-flex gap-3">
+            <span><a href="" class="text-decoration-none text-white">Home</a></span>
+            <span><a href="" class="text-decoration-none text-white">Courses</a></span>
+            <span><a href="" class="text-decoration-none text-white">Tasks</a></span>
+            <span><a href="" class="text-decoration-none text-white">Profile</a></span>
+        </nav>
+    </header>
+    <article class="d-flex align-items-center justify-content-between border border-2 p-3 my-1 bg-white"
+        style="width:100%; height: 400px;">
+        <div class="align-items-center">
+            <h1 class=" fw-bold">Welcome Students</h1>
+            <p>Learn HTML,CSS,JavaScript and Java With daily practise tasks</p>
+            <button class="btn btn-primary">Strat Learning</button>
+        </div>
+        <div style="width: 50%; height: 100%; " class="d-flex justify-content-end">
+            <img style="width: 100%; height: 100%;" class="rounded rounded-2" src="./public/images/moon.jpg"
+                alt="not found">
+        </div>
+    </article>
+    <section>
+        <div class="row my-1" id="top">
+            <div class="col-4 bg-white">
+                <h2 class="fw-bold">HTML</h2>
+                <p>10 task Completed</p>
+            </div>
+            <div class="col-4 bg-white ">
+                <h2 class="fw-bold">CSS</h2>
+                <p>10 task Completed</p>
+            </div>
+            <div class="col-4 bg-white">
+                <h2 class="fw-bold">JavaScript</h2>
+                <p>10 task Completed</p>
+            </div>
+        </div>
+        <div class="row my-1" id="bottom">
+            <div class="col-4 bg-white">
+                <h2 class="fw-bold">Java</h2>
+                <p>10 task Completed</p>
+            </div>
+            <div class="col-4 bg-white ">
+                <h2 class="fw-bold">Sql</h2>
+                <p>10 task Completed</p>
+            </div>
+            <div class="col-4 bg-white">
+                <h2 class="fw-bold">SpringBoot</h2>
+                <p>10 task Completed</p>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
