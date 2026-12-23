@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.css">
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+    <title>MediCare Hospital</title>
+    <style>
+        .image{
+            transition: 0.5s;
+        }
+        img{
+            border-radius: 10px;
+        }
+        .image:hover
+        {
+            transform: scale(1.05);
+            transition: 1s;
+        }
+        .card,form,aside span
+        {
+            transition: 0.5s;
+        }
+        .card:hover,form:hover,aside span:hover
+        {
+            transform: translateY(-20px);
+            transition: 1s;
+        }
+        a
+        {
+            transition: 0.5s;
+        }
+        a:hover
+        {
+            transform: translateX(5px);
+            transition: 1s;
+            color: lightyellow;
+        }
+    </style>
+</head>
+<body>
+    <header class="p-2 bg-primary d-flex justify-content-between align-items-center text-white">
+        <div><h1 class="bi bi-hospital fs-3"> MediCare</h1></div>
+        <nav class="fs-5 d-flex gap-3">
+            <a class="text-decoration-none text-white" href="">Home</a>
+            <a class="text-decoration-none text-white" href="">Doctors</a>
+            <a class="text-decoration-none text-white" href="">Srevices</a>
+            <a class="text-decoration-none text-white" href="">Contact</a>
+        </nav>
+    </header>
+        <article class="row w-100 p-4">
+            <div class="col d-flex flex-column justify-content-center align-items-baseline">
+                <div class="header">
+                    <h1 class="text-primary fw-bold">24/7 Healthcare Services</h1>
+                </div>
+                <div class="body">
+                    <p>Providing quality treatment with experienced doctors and advanced medical facilities. Your health is our priority.</p>
+                </div>
+                <div>
+                    <button class="btn btn-primary">Book Appoinment</button>
+                    <button class="btn btn-outline-primary">Book Services</button>
+                </div>
+            </div>
+            <div class="image col">
+                <img src="./public/images/Hospital2.jpg" alt="images is Unable to load " class="w-100">
+            </div>
+        </article>
+        <section class="my-3">
+            <div class="d-flex justify-content-center"><h2 class="text-primary">Our Services</h2></div>
+            <div class="d-flex justify-content-between p-4">
+                <div class="card d-flex flex-column justify-content-center align-items-center bg-light shadow shadow-md p-4 rounded " style="width: 350px; height: 300px;">
+                    
+                        <span class="bi bi-heart-fill text-danger fs-1"></span>
+                   
+                        <h3>Emergency</h3>
+                        <p>24 Hours Emergency Care Available</p>
+                    
+                        <button class="btn btn-danger">View More</button>
+                    </div>
+                    <div class="card  d-flex flex-column justify-content-center align-items-center bg-light shadow shadow-md p-4" style="width: 350px;height: 300px;">
+                    
+                        <span class="bi bi-capsule text-success fs-1"></span>
+                   
+                        <h3>Pharmacy</h3>
+                        <p>Medicine Available All Time</p>
+                    
+                        <button class="btn btn-success">View More</button>
+                    </div>
+                    <div class="card d-flex flex-column justify-content-center align-items-center bg-light shadow shadow-md p-4"  style="width: 350px;height: 300px;">
+                    
+                        <span class="bi bi-truck text-primary fs-1"></span>
+                   
+                        <h3>Amulance</h3>
+                        <p>Fast Ambulance Service</p>
+                    
+                        <button class="btn btn-primary">View More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="my-5" style="height: 600px; width: 100%;">
+            <div class="d-flex justify-content-center"><h2 class="text-primary">Our Doctors</h2></div>
+            <article class="py-5 px-2 d-flex justify-content-between h-100">
+                <div class="card " style="width: 400px;">
+                    <div class="card-header h-75 w-100">
+                        <img class="" src="./public/images/Bharath.jpg" alt="" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="card-body">
+                        <span>Dr. Akshaya </span> <span class="bg-success p-2 rounded"> 10 Years Exp</span>
+                        <p>Cardiologist</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary">Book Now</button>
+                    </div>
+                </div>
+                 <div class="card" style="width: 400px;">
+                    <div class="card-header h-75">
+                        <img class="h-100 w-100" src="./public/images/Bharath.jpg" alt="">
+                    </div>
+                    <div class="card-body">
+                        <span>Dr. Akshaya </span> <span class="bg-success p-2 rounded"> 10 Years Exp</span>
+                        <p>Cardiologist</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary">Book Now</button>
+                    </div>
+                </div>
+                 <div class="card" style="width: 400px;">
+                    <div class="card-header h-75">
+                        <img class="h-100 w-100" src="./public/images/manoj.jpg" alt="">
+                    </div>
+                    <div class="card-body">
+                        <span>Dr. Akshaya </span> <span class="bg-success p-2 rounded"> 10 Years Exp</span>
+                        <p>Cardiologist</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary">Book Now</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+        <div class="my-5 rounded border border-danger border-1 d-flex justify-content-between align-items-center p-3" style="background-color: rgb(221, 105, 105);">
+            <div>
+                <h3 class="bi bi-exclamation-triangle-fill"> Emergency Hotline</h3>
+                <p>Available 24×7 for critical care</p>
+            </div>
+            <div><button class="btn btn-danger">Call Now</button></div>
+        </div>
+        <section class="my-5 w-100">
+            <div class="d-flex justify-content-center align-items-center">
+                <h3 class="text-primary fw-bold">Hospital Statistics</h3>
+            </div>
+            <article class="row gap-4 my-5 w-100">
+               <div class="col  p-5 rounded shadow shadow-md fw-bold shadow shadow-md d-flex flex-column justify-content-center align-items-center card" style="width: 190px;">
+                    <span class="fs-2 text-primary">120+</span>
+                    <span class="fs-5">Doctors</span>
+                </div>
+                <div class="col  p-5 rounded shadow shadow-md fw-bold shadow shadow-md d-flex flex-column justify-content-center align-items-center card" style="width: 190px;">
+                    <span class="fs-2 text-success">5000+</span>
+                    <span class="fs-5">Patients</span>
+                </div>
+                <div class="col  p-5 rounded shadow shadow-md fw-bold shadow shadow-md d-flex flex-column justify-content-center align-items-center card" style="width: 190px;">
+                    <span class="fs-2 text-danger">50+</span>
+                    <span class="fs-5">Department</span>
+                </div>
+                <div class="col  p-5 rounded shadow shadow-md fw-bold shadow shadow-md d-flex flex-column justify-content-center align-items-center card" style="width: 190px;">
+                    <span class="fs-2 text-warning">24x7</span>
+                    <span class="fs-5">Emergency</span>
+                </div>
+            </article>
+        </section>
+        <section class="d-flex flex-column justify-content-center align-items-center p-5">
+            <div class="text-center"><h3 class="text-primary fw-bold">Book Appoinment</h3></div>
+            <form action="user" method="post" class="w-75 p-5 my-5 border border-1 shadow shadow-sm rounded">
+                <div>
+                    <label for="name"></label>
+                    <div>
+                        <input class="form-control" type="text" placeholder="Patient Name" required name="name" id="name">
+                    </div>
+                </div>
+                  <div>
+                    <label for="email"></label>
+                    <div>
+                        <input class="form-control" type="text" placeholder="Email Address" required name="email" id="email">
+                    </div>
+                </div>
+                  <div>
+                    <label for="department"></label>
+                    <div>
+                       <select class="form-select" name="department" id="department" required>
+                        <option value="Dental">Denatal</option>
+                        <option value="Neural">Neural</option>
+                        <option value="Ortho">Ortho</option>
+                        <option value="Cardiology">Cardiology</option>
+                       </select>
+                    </div>
+                </div>
+                  <div>
+                    <label for="date"></label>
+                    <div>
+                        <input class="form-control" type="date"  required name="date" id="date">
+                    </div>
+                </div>
+                <div class="mt-5">
+                    <button class="btn btn-primary rounded w-100">Submit</button>
+                </div>
+            </form>
+        </section>
+        <footer class="bg-primary text-white ">
+            <div class="row p-3">
+                <div class="col">
+                    <div><h1 class="bi bi-hospital fs-3 fw-bold"> MediCare</h1></div>
+                    <p class="text-justify">Providing world-class healthcare services with experienced doctors and advanced facilities. Your health is our priority.</p>
+                </div>
+                <div class="col">
+                    <h3>Quick Link</h3>
+                    <nav class="d-flex flex-column">
+                        <a class="text-white text-decoration-none" href="">Home</a>
+                        <a class="text-white text-decoration-none" href="">Doctores</a>
+                        <a class="text-white text-decoration-none" href="">Services</a>
+                        <a class="text-white text-decoration-none" href="">Appoinment</a>
+                        <a class="text-white text-decoration-none" href="">Contact Us</a>
+                        
+                    </nav>
+                </div>
+                <div class="col-5">
+                    <div><h3>Contact Info</h3></div>
+                    <address>
+                        <div><span class="bi bi-geo-fill">Hydarabad,Telagna</span></div>
+                        <div><span class="bi bi-telephone-fill"><a class="text-white text-decoration-none" href="tel:+919988776655">+919988776655</a></span></div>
+                        <div><span class="bi bi-envelope-fill"><a class="text-white text-decoration-none" href="mailto: medicare@gmail.com"> medicare@gmail.com</a></span></div>
+                    </address>
+                    <aside class="d-flex gap-3">
+                        <span class="bi bi-facebook fs-3"><a href=""></a></span>
+                        <span class="bi bi-instagram fs-3"><a href=""></a></span>
+                        <span class="bi bi-twitter-x fs-3"><a href=""></a></span>
+                        <span class="bi bi-youtube fs-3 "><a href=""></a></span>
+                    </aside>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center p-1">
+                <p>© 2026 MediCare Hospital | All Rights Reserved</p>
+            </div>
+        </footer>
+</body>
+</html>
